@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="sportcalendar.client/sportcalendar.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SportCalendar.Server/SportCalendar.Server.csproj" />
+</Solution>
